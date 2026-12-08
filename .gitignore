@@ -1,0 +1,20 @@
+# Build outputs & compiled plugin binaries
+bin/
+obj/
+mod/plugins/
+
+# IDE & editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# OS & temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini

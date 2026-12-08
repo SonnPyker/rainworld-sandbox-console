@@ -1,0 +1,19 @@
+{
+  "id": "user.creature_spawner",
+  "name": "Creature Spawner",
+  "version": "1.1.0",
+  "target_game_version": "v1.11.8",
+  "authors": "User",
+  "description": "Monochrome Rain World UI creature spawner, live room inspector, and Full-Room Ecosystem Observer Mode for testing modded (Fisobs / Critob / custom CreatureTemplate), Vanilla, Downpour, and Watcher creatures. F8 Menu, F7 Quick-Spawn, F6 Clear, F9 Freeze, F10 Observer Mode.",
+  "requirements": [],
+  "requirements_names": [],
+  "priorities": [],
+  "tags": [
+    "Tools",
+    "Creatures",
+    "Base",
+    "Downpour",
+    "Watcher"
+  ],
+  "checksum_override_version": false
+}
